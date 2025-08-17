@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['adenocarcinoma', 'large_cell_carcinoma', 'squamous_cell_carcinoma']
+
+roboflow:
+  workspace: xpertlungs
+  project: cancer_detection-0xm6f
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/xpertlungs/cancer_detection-0xm6f/dataset/1

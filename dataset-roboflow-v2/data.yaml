@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['adenocarcinoma', 'large_cell_carcinoma', 'squamous_cell_carcinoma']
+
+roboflow:
+  workspace: xpertlungs
+  project: lungxpert
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/xpertlungs/lungxpert/dataset/2
